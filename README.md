@@ -181,6 +181,24 @@ msp432-seizure-detection-system/
 - Hardware/software integration
 - Embedded systems debugging
 
-## Notes
+## Testing and Validation
 
-This project is an embedded systems prototype created for educational purposes. It is not intended for real medical use.
+The [project report](docs/project-report.pdf) documents separate module tests and integrated hardware tests.
+
+| Test | Reported result |
+|---|---|
+| Accelerometer movement | Exercised detection states with different movement patterns |
+| Display and controls | Tested the LCD, timer, buttons, threshold potentiometer, LEDs and buzzer |
+| Valid UART packets | Response module handled incoming packets |
+| Disconnected UART link | LCD displayed a communication fault; LED and buzzer alerts activated |
+| Restored UART link | System recovered after valid packets resumed |
+
+These are classroom functional checks, not independently reproduced or clinical test results.
+
+## Limitations
+
+- Motion-based classification uses configurable thresholds; sensitivity, specificity and false-alarm rates have not been clinically validated.
+- The UART checksum checks packet integrity but does not provide cryptographic authentication or confidentiality.
+- Broader movement-pattern testing, improved filtering and event logging remain future work.
+
+This project is an educational embedded systems prototype, not a medical device.
