@@ -2,6 +2,32 @@
 
 A two-module embedded systems project built with MSP432 microcontrollers that simulates seizure detection and emergency response using accelerometer data, UART communication, LCD output, and a seven-segment timer.
 
+## Project Documentation
+
+- [Final project report (PDF)](docs/project-report.pdf)
+- [Editable project report (Word)](docs/project-report.docx)
+- [System block diagram](docs/images/system-block-diagram.png)
+- [Detection state machine](docs/images/detection-state-machine.png)
+- [Hardware wiring schematic](docs/images/wiring-schematic.jpg)
+
+Course project by Nathaniel Corona and Benjamin Gurovich.
+
+## Hardware Demonstration
+
+The photos show the physical two-board prototype during classroom testing.
+
+### Detection and response modules
+
+<img src="docs/images/detection-module.webp" alt="MSP432 detection board with accelerometer and buzzer" width="295"> <img src="docs/images/response-module.webp" alt="MSP432 response board with LCD and three-digit timer showing the disarmed normal state" width="295">
+
+*Detection module with accelerometer (left); response module with LCD and seven-segment display (right).*
+
+### Communication fault and integrated prototype
+
+<img src="docs/images/uart-fault-test.webp" alt="LCD displaying COMM FAULT and SENSOR LOST during a UART communication fault test" width="295"> <img src="docs/images/integrated-prototype.webp" alt="Integrated two-module hardware prototype on a laboratory workbench" width="224">
+
+*UART communication fault test (left); integrated two-module hardware setup (right).*
+
 ## Project Overview
 
 The system is divided into two independent MSP432 modules:
@@ -128,6 +154,17 @@ msp432-seizure-detection-system/
 │   ├── response_main.c
 │   ├── lcdLib_432.c
 │   └── lcdLib_432.h
+├── docs/
+│   ├── project-report.pdf
+│   ├── project-report.docx
+│   └── images/
+│       ├── detection-module.webp
+│       ├── response-module.webp
+│       ├── uart-fault-test.webp
+│       ├── integrated-prototype.webp
+│       ├── system-block-diagram.png
+│       ├── detection-state-machine.png
+│       └── wiring-schematic.jpg
 └── README.md
 ```
 
